@@ -1,0 +1,6 @@
+pandas
+pycountry
+spacy
+sentence-transformers
+google-genai
+python-dotenv
